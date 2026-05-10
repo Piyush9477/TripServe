@@ -1,15 +1,4 @@
 # TripServe
-
-## Table of Contents
- 
-- [About the Project](#-about-the-project)
-- [Features](#-features)
-- [Tech Stack](#-tech-stack)
-- [Getting Started](#-getting-started)
-- [API Reference](#-api-reference)
-- [Project Structure](#-project-structure)
-- [Environment Variables](#-environment-variables)
----
  
 ## About the Project
  
