@@ -8,7 +8,7 @@ services:
       - key: MONGO_URI
         sync: false
       - key: JWT_SECRET
-        value: tripserve_super_secret_jwt_key_2024
+        value: GdA1TuQNMJBIEgLXE8HJ0OJviDDjyuBdZ7O5D7IrR7u
       - key: FRONTEND_URL
         sync: false
       - key: NODE_ENV
