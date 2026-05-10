@@ -191,8 +191,8 @@ tripserve/
 | `PORT` | Server port (default: 5000) | No |
 | `MONGO_URI` | MongoDB Atlas connection string | Yes |
 | `JWT_SECRET` | Secret key for signing JWT tokens | Yes |
-| `EMAIL_USER` | Gmail address for sending OTP | No* |
-| `EMAIL_PASS` | Gmail App Password | No* |
+| `EMAIL_USER` | Gmail address for sending OTP | Yes |
+| `EMAIL_PASS` | Gmail App Password | Yes |
 | `FRONTEND_URL` | Frontend URL for CORS | No |
 | `NODE_ENV` | `development` or `production` | No |
  
